@@ -25,8 +25,15 @@ set(Dependencies			"${CMAKE_CURRENT_SOURCE_DIR}/Dependencies")
 # Configuration variables & paths
 #------------------------------------------------------------------------#
 
-# Executable location
-cfg_path_type(Application_Path	"${Root_Build_Directory}/App")
+# Executable location - The name has to match the name given to the variable in:
+
+# argument in 
+# ${PROJECT_NAME} its just an way to avoid repetitive writing of the project name.
+# App_builder(${PROJECT_NAME} 
+# name of the dir/ to which it will be outputted to.
+# OUTPUT_DIR                  Application
+
+cfg_path_type(Application_Path	"${Root_Build_Directory}/Application")
 
 # Library location
 cfg_path_type(Library_Path		"${Root_Build_Directory}/Library")

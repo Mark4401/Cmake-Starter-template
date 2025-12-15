@@ -2,18 +2,18 @@ cmake_minimum_required(VERSION 3.22 FATAL_ERROR)
 
 # <Project name of your choice> VERSION <version of your project - 0.0.X or 0.X.X> | NOTE: X is just 
 # an numerical place holder. 
-project(App_Demo VERSION 0.1)
+project(App_Demo VERSION 0.0.1)
 
 # list() allows/extends Cmake's ability to find 3rd party libraries outside its default scope
-# The only path needed to be edit-it is "${Application_Path}" with your variable name from before.
+# The only path needed to be edit-it is "${Library_Path}" with your variable name from before.
 # in - # Executable location.
 
-list(APPEND CMAKE_PREFIX_PATH "${Application_Path}")
+list(APPEND CMAKE_PREFIX_PATH "${Library_Path}")
 
 # find_package() need the name of the library, minium version if any, and optional REQUIRED 
 # for Strict version NEDED.
 
-# find_package(Library_Demo 0.0.1 REQUIRED)
+find_package(Library_Demo 0.0.1 REQUIRED)
 
 
 #------------------------------------------------------------------------#
@@ -79,6 +79,5 @@ App_builder(${PROJECT_NAME}
     # targets the dependencies information for the libraries or 3rd party tools 
     # Examples: versions, Objects, etc.. 
     # ws2_32 bing the name of Windows networking library target information. 
-    # LINK_LIBS                   ws2_32 Library_Demo::Library_Demo
-    LINK_LIBS                   ""
+    LINK_LIBS                   ws2_32 Library_Demo::Library_Demo
 )
