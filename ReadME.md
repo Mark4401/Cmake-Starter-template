@@ -108,6 +108,6 @@ add_subdirectory(Host)
 **Client & Host - cmake overview**
 
 [Client - cmake overview](Wiki/Client/Client-cmake-overview.md)  
-[Host - cmake overview](Wiki/Client/Client-cmake-overview.md)
+[Host - cmake overview](Wiki/Host/host-cmake-overview.md)
 
 
